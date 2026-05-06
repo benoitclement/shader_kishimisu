@@ -1,0 +1,15 @@
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/shaders
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/shaders/galaxy.frag
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/shaders/shader.frag
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/ben/dev/lab/glsl_tests/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf

@@ -1,0 +1,90 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run -d chrome
+
+## exception
+
+ShaderCompilerException: ShaderCompilerException: Shader compilation of "/home/ben/dev/lab/glsl_tests/shaders/galaxy.frag" to "build/flutter_assets/shaders/galaxy.frag" failed with exit code 1.
+impellerc stdout:
+
+impellerc stderr:
+Compilation to SkSL failed.
+"/home/ben/dev/lab/glsl_tests/shaders/galaxy.frag": GLSL to SPIRV failed; Compilation error. 1 error(s) and 0 warning(s).
+/home/ben/dev/lab/glsl_tests/shaders/galaxy.frag:20: error: '' :  syntax error, unexpected IDENTIFIER
+
+
+
+
+
+
+```
+#0      ShaderCompiler.compileShader (package:flutter_tools/src/build_system/tools/shader_compiler.dart:196:9)
+<asynchronous suspension>
+#1      writeBundle.<anonymous closure> (package:flutter_tools/src/bundle_builder.dart:208:25)
+<asynchronous suspension>
+#2      Future.wait.<anonymous closure> (dart:async/future.dart:546:21)
+<asynchronous suspension>
+#3      writeBundle (package:flutter_tools/src/bundle_builder.dart:171:3)
+<asynchronous suspension>
+#4      WebDevFS.update (package:flutter_tools/src/isolated/devfs_web.dart:342:9)
+<asynchronous suspension>
+#5      ResidentWebRunner._updateDevFS (package:flutter_tools/src/isolated/resident_web_runner.dart:801:35)
+<asynchronous suspension>
+#6      ResidentWebRunner.run.<anonymous closure> (package:flutter_tools/src/isolated/resident_web_runner.dart:334:41)
+<asynchronous suspension>
+#7      asyncGuard.<anonymous closure> (package:flutter_tools/src/base/async_guard.dart:108:24)
+<asynchronous suspension>
+```
+
+## flutter doctor
+
+```
+[✓] Flutter (Channel stable, 3.41.9, on Ubuntu 26.04 LTS 7.0.0-14-generic, locale en_US.UTF-8) [38ms]
+    • Flutter version 3.41.9 on channel stable at /home/ben/development/flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision 00b0c91f06 (3 days ago), 2026-04-29 10:03:19 -0700
+    • Engine revision 42d3d75a56
+    • Dart version 3.11.5
+    • DevTools version 2.54.2
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[✓] Android toolchain - develop for Android devices (Android SDK version 37.0.0) [1,014ms]
+    • Android SDK at /home/ben/Android/Sdk
+    • Emulator version 36.5.11.0 (build_id 15261927) (CL:N/A)
+    • Platform android-36, build-tools 37.0.0
+    • ANDROID_HOME = /home/ben/Android/Sdk
+    • Java binary at: /opt/android-studio/jbr/bin/java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 21.0.4+-12422083-b607.1)
+    • All Android licenses accepted.
+
+[✓] Chrome - develop for the web [10ms]
+    • Chrome at google-chrome
+
+[✓] Linux toolchain - develop for Linux desktop [383ms]
+    • Ubuntu clang version 21.1.8 (6ubuntu1)
+    • cmake version 4.2.3
+    • ninja version 1.13.2
+    • pkg-config version 2.5.1
+    • OpenGL core renderer: NVIDIA GeForce RTX 4070 Ti/PCIe/SSE2
+    • OpenGL core version: 4.6.0 NVIDIA 595.58.03
+    • OpenGL core shading language version: 4.60 NVIDIA
+    • OpenGL ES renderer: NVIDIA GeForce RTX 4070 Ti/PCIe/SSE2
+    • OpenGL ES version: OpenGL ES 3.2 NVIDIA 595.58.03
+    • OpenGL ES shading language version: OpenGL ES GLSL ES 3.20
+    • GL_EXT_framebuffer_blit: yes
+    • GL_EXT_texture_format_BGRA8888: yes
+
+[✓] Connected device (2 available) [47ms]
+    • Linux (desktop) • linux  • linux-x64      • Ubuntu 26.04 LTS 7.0.0-14-generic
+    • Chrome (web)    • chrome • web-javascript • Google Chrome 147.0.7727.116
+
+[✓] Network resources [176ms]
+    • All expected network resources are available.
+
+• No issues found!
+```
